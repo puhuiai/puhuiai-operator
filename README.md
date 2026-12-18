@@ -11,17 +11,19 @@ PuhuiOperator is a free Windows desktop "agent operator": you give one plain-lan
 | 入口 | 链接 | 说明 |
 |---|---|---|
 | 国内直链（推荐） | <https://puhuiai.com.cn/api/apps/puhui-operator/download> | 走普惠AI 应用商店下载通道 |
-| GitHub 备份 | [PuhuiOperator_Setup_v4.0.0.exe](https://github.com/puhuiai/puhuiai-operator/releases/download/puhui-operator-4.0.0-windows/PuhuiOperator_Setup_v4.0.0.exe) | 与直链同一文件 |
+| GitHub 备份（二代） | [PuhuiEveryMatch-Setup-2.0.1.exe](https://github.com/puhuiai/puhuiai-operator/releases/download/puhui-operator-everymatch-2.0.1-windows/PuhuiEveryMatch-Setup-2.0.1.exe) | 普惠AI智能体操作员-EveryMatch 二代 |
 | 全部版本 | <https://github.com/puhuiai/puhuiai-operator/releases> | 含校验文件 SHA256SUMS |
 | 应用商店 | <https://puhuiai.com.cn/store> | 版本号与更新记录 |
 
 ```
-文件名    PuhuiOperator_Setup_v4.0.0.exe
-大小      22,323,002 字节
-SHA-256   63c771a6be81f4beacb72c625515e92e7b7ad75b101ab196cc07661b738ccebc
+文件名    PuhuiEveryMatch-Setup-2.0.1.exe（普惠AI智能体操作员-EveryMatch 二代）
+大小      16,698,387 字节
+SHA-256   50c95f4e72f3476681ac76a18298e899c341d308886e3f61f57a4d4056734359
 ```
 
-校验：`Get-FileHash .\PuhuiOperator_Setup_v4.0.0.exe -Algorithm SHA256`，与上面一致再用。安装包未做代码签名，Windows 可能提示“未知发布者”：点 **更多信息 → 仍要运行**。
+（上一代 v4.0.0 安装包与旧 release 仍保留在 Releases 中可回退。）
+
+校验：`Get-FileHash .\PuhuiEveryMatch-Setup-2.0.1.exe -Algorithm SHA256`，与上面一致再用。安装包未做代码签名，Windows 可能提示“未知发布者”：点 **更多信息 → 仍要运行**。
 
 ## 它做什么
 
@@ -33,13 +35,13 @@ SHA-256   63c771a6be81f4beacb72c625515e92e7b7ad75b101ab196cc07661b738ccebc
 
 ## 怎么装
 
-1. 下载 `PuhuiOperator_Setup_v4.0.0.exe`，双击运行。
+1. 下载 `PuhuiEveryMatch-Setup-2.0.1.exe`，双击运行。
 2. 若弹出“Windows 已保护你的电脑”，点 **更多信息 → 仍要运行**。
-3. 装到 `%LOCALAPPDATA%\Programs\PuhuiOperator`，只影响当前用户，**不需要管理员权限**。
-4. 装完双击桌面的「普惠AI智能体操作员」，自动打开内置操作界面（只监听本机 127.0.0.1）。
+3. 默认装到 `D:\PuhuiEveryMatch\app-2.0.0`（数据在 `D:\PuhuiEveryMatch\data`）。
+4. 装完双击桌面「普惠AI智能体操作员-EveryMatch」，打开总控台（只监听本机 127.0.0.1）。
 5. 卸载：开始菜单 →「普惠AI智能体操作员」→「卸载」，或系统设置里的应用列表。
 
-## 这一版（v4.0.0）
+## 这一版（v2.0.1 · 二代）
 
 - **首个 Windows 安装包**：自带 Python 运行时，无需另装环境，断网也能装。
 - **内置操作界面**：装完桌面/开始菜单都有快捷方式，双击直接打开。
